@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+  <head>
+      <meta charset="UTF-8" />
+          <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+              <meta name="theme-color" content="#10111a" />
+                  <meta name="description" content="NOBARIN — nonton YouTube bareng sambil video call." />
+                      <title>NOBARIN — Watch Together</title>
+                        </head>
+                          <body>
+                            <script>
+                                function showErr(m) {
+                                    document.body.insertAdjacentHTML('afterbegin',
+                                          '<pre style="padding:16px;color:red;white-space:pre-wrap;background:#fff">' + m + '</pre>');
+                                            }
+                                              window.addEventListener('error', function (e) { showErr(e.message + ' @ ' + e.filename + ':' + e.lineno); });
+                                                window.addEventListener('unhandledrejection', function (e) { showErr(String(e.reason)); });
+                                                </script>
+                              <div id="root"></div>
+                                  <script type="module" src="/src/main.jsx"></script>
+                                    </body>
+                                    <script>
+                                        function showErr(m) {
+                                            document.body.insertAdjacentHTML('afterbegin',
+                                                  '<pre style="padding:16px;color:red;white-space:pre-wrap;background:#fff">' + m + '</pre>');
+                                                    }
+                                                      window.addEventListener('error', function (e) { showErr(e.message + ' @ ' + e.filename + ':' + e.lineno); });
+                                                        window.addEventListener('unhandledrejection', function (e) { showErr(String(e.reason)); });
+                                                        </script>
+                                    </html>
+                                    
